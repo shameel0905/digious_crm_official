@@ -119,7 +119,8 @@ const corsOptions = {
       "http://100.114.9.93:3000",
       "http://localhost:5000",
       "http://169.254.83.107:3000",
-      "https://digious-crm.vercel.app"
+      "https://digious-crm.vercel.app",
+      "https://digious-crm-6967.vercel.app"
     ];
 
     // Add environment-specific origins from .env
